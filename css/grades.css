@@ -1,0 +1,154 @@
+.badge {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 900;
+    border: 2px solid var(--border-color);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-green {
+    background: var(--accent-color);
+    color: white;
+}
+
+.badge-orange {
+    background: var(--primary-color);
+    color: white;
+}
+
+.badge-yellow {
+    background: #ffc107;
+    color: #000;
+}
+
+.badge-red {
+    background: #dc3545;
+    color: white;
+}
+
+.performance-excellent {
+    color: var(--accent-color);
+}
+
+.performance-good {
+    color: #28a745;
+}
+
+.performance-average {
+    color: #ffc107;
+}
+
+.performance-needs-improvement {
+    color: #dc3545;
+}
+
+.grade-progress-container {
+    position: relative;
+    height: 30px;
+    background: var(--bg-secondary);
+    border: 3px solid var(--border-color);
+    overflow: hidden;
+    margin: 1rem 0;
+}
+
+.grade-progress-bar {
+    height: 100%;
+    transition: width 0.6s ease, background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 900;
+    font-size: 0.9rem;
+}
+
+.subject-grade-card {
+    background: var(--bg-card);
+    border: 3px solid var(--border-color);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    transition: var(--transition);
+}
+
+.subject-grade-card:hover {
+    box-shadow: var(--shadow-brutal);
+    transform: translateX(5px);
+}
+
+.grade-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 4px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    font-weight: 900;
+}
+
+.assignments-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.assignments-table thead {
+    background: var(--bg-secondary);
+}
+.assignments-table th {
+    padding: 1rem;
+    border: 2px solid var(--border-color);
+    text-align: left;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+.assignments-table td {
+    padding: 1rem;
+    border: 2px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.assignments-table tbody tr {
+    transition: var(--transition);
+    background: var(--bg-card);
+}
+
+.assignments-table tbody tr:hover {
+    background: var(--bg-secondary);
+    transform: translateX(3px);
+}
+.grade-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    font-weight: 900;
+    border: 2px solid var(--border-color);
+    color: white;
+    text-align: center;
+    min-width: 60px;
+}
+@media (max-width: 968px) {
+    .assignments-table {
+        font-size: 0.85rem;
+    }
+    
+    .assignments-table th,
+    .assignments-table td {
+        padding: 0.75rem 0.5rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .assignments-table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    .assignments-table th,
+    .assignments-table td {
+        padding: 0.6rem 0.4rem;
+        font-size: 0.8rem;
+    }
+}
